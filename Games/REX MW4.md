@@ -1,15 +1,17 @@
 [Weapon Showcase](https://www.youtube.com/playlist?list=PLSB-ftqotdLU)
-*Updated on 16/10/26 (d/m/y)*
+*(s1)Updated on 06/11/26 (d/m/y)*
 | In-game       | Code Name   |
 |---------------|-------------|
 | Kastov 762    | ar_akilo
 | Han 86        | ar_kilo2
 | Axion         | ar_kilo437
+| Cronen Osprey | ar_cromeo 
 | M4            | ar_mike4
 | Hyeon Burst   | ar_xar1
 | Oden          | br_asierra12
 | Patriot XMR   | br_uxray
 | Cronen Squall | br_ngsierra
+| CSG-35        | sm_fmgolf
 | Vel 46        | sm_mpapa7
 | Wz.55 Striga  | sm_pmike63
 | PPSh-41       | sm_psierra41
