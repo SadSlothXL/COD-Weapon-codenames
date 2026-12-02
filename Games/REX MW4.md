@@ -1,5 +1,5 @@
 [Weapon Showcase](https://www.youtube.com/playlist?list=PLSB-ftqotdLU)
-*(s1)Updated on 06/11/26 (d/m/y)*
+*(s1r)Updated on 02/12/26 (d/m/y)*
 | In-game       | Code Name   |
 |---------------|-------------|
 | Kastov 762    | ar_akilo
@@ -19,6 +19,7 @@
 | X-58 Nyx      | sm_xsm1
 | Rezi 12       | sh_bmike3
 | Warlord       | sh_xsh1
+| JAK 12        | sh_aalpha12
 | FiNN LMG      | lm_sierrax
 | Type 73       | lm_tango73
 | APOC-338      | lm_recho
