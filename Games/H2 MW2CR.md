@@ -21,7 +21,7 @@
 | M16A4               | m16
 | M240                | m240
 | M4A1                | m4
-| M9                  | berett/m9
+| M9                  | beretta/m9
 | M93 Raffica         | beretta_393/beretta393
 | MG4                 | mg4
 | Mini-Uzi            | uzi

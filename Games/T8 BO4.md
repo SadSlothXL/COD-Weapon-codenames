@@ -5,7 +5,7 @@
 | ABR 223             | mid_burst/midburst
 | AN-94               | an94
 | Argus               | prec/argus
-| Auger DMR           | surgeon/power_semi
+| Auger DMR           | surgeon/tr_power_semi
 | Backhander          | zombie_arm/zom_arm
 | Ballistic Knife     | knife_ballistic/ballistic_knife
 | Cha-Ching           | coinbag/money_bag
@@ -41,7 +41,7 @@
 | Reaver C86          | crossbow
 | Rising Tide         | pirate_cutlass
 | RK 7 Garrison       | pistol_burst
-| SDM                 | power_semi
+| SDM                 | sniper_power_semi
 | SG12                | shotgun_semi
 | SWAT RFT            | ar_standard
 | Saug 9mm            | smg_handling

@@ -59,7 +59,7 @@
 | Orso                  | beretta_mp
 | P-08                  | luger_mp
 | Panzerschreck         | panzerschreck_mp
-| PPSh-41               | ptrs41_mp
+| PPSh-41               | ppsh41_mp
 | Proto-X1              | tokyo_mp
 | PTRS-41               | ptrs41_mp
 | Push Dagger           | dagger_mp
