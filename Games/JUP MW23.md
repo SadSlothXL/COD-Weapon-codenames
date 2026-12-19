@@ -21,7 +21,7 @@
 | Holger 26       | lm_mgolf36
 | Haymaker        | sh_oromeo12
 | KATT-AMR        | sn_hsierra
-| KV Inhibtor     | sn_svictor
+| KV Inhibitor    | sn_svictor
 | Kar98k          | dm_kappa98
 | Karambit        | me_karambit
 | Kastov LSW      | lm_rpapa20

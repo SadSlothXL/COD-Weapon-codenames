@@ -31,8 +31,8 @@
 | PP2000              | pp2000_mp
 | Ranger              | ranger_mp
 | Riot Shield         | riotshield_mp
-| RPD                 | rpg_mp
-| RPG-7               | rpd_mp
+| RPD                 | rpd_mp
+| RPG-7               | rpg_mp
 | SCAR-H              | scar_mp
 | SPAS-12             | spas12_mp
 | Striker             | striker_mp
